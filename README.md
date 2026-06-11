@@ -6,10 +6,10 @@ This project analyzes retail sales data from the Superstore dataset using Python
 ## Business Problem
 Management wants to understand:
 
-Which product categories generate the most profit?
-Which products and states contribute to losses?
-How discounts impact profitability
-Which regions and markets drive business performance
+- Which product categories generate the most profit?
+- Which products and states contribute to losses?
+- How discounts impact profitability
+- Which regions and markets drive business performance
 
 ## Tools & Technologies
 - Python
@@ -32,22 +32,21 @@ Company Performance
 - Total Profit: $286,397.02
 - Profit Margin: 12.47%
 
-Category Performance
+### Category Performance
 | Category        | Profit Margin |
 | --------------- | ------------: |
 | Technology      |        17.40% |
 | Office Supplies |        17.04% |
 | Furniture       |         2.49% |
 
-
 Furniture generated significant revenue but delivered substantially lower profitability than other categories.
 
-Product Insights
+## Product Insights
 - Tables generated a profit margin of -8.56%
 - Bookcases generated a profit margin of -3.02%
 - High discount levels were associated with many loss-generating products.
 
-Regional Performance
+### Regional Performance
 | Region  | Profit Margin |
 | ------- | ------------: |
 | West    |        14.94% |
