@@ -28,5 +28,41 @@ What factors are driving or reducing profitability in the Superstore business?
 - `bottom_10_states_profit.png` - Chart showing worst states by profit
 - `profit_by_region.png` - Chart showing profit by region
 
-## Conclusion
-The analysis suggests that the business should review discounting strategies for Furniture products, especially Tables and Bookcases, and investigate loss-heavy states such as Texas, Ohio, Pennsylvania, and Illinois.
+## Visualizations
+
+### Profit by Region
+![Profit by Region](profit_by_region.png)
+
+### Top 10 States by Profit
+![Top 10 States](top_10_states_profit.png)
+
+### Bottom 10 States by Profit
+![Bottom 10 States](bottom_10_states_profit.png)
+
+### Discount vs Profit
+![Discount vs Profit](discount_vs_profit.png)
+
+## Business Recommendations
+
+1. Review discount policies for Tables and Bookcases, which were the primary loss-generating furniture sub-categories.
+
+2. Investigate pricing and sales strategies in Texas, Ohio, Pennsylvania, and Illinois, which generated significant losses despite substantial sales volume.
+
+3. Expand focus on Technology products, which generated the highest profit and strongest profit margins.
+
+4. Analyze successful sales patterns in California and New York to identify strategies that can be replicated in lower-performing markets.
+
+5. Monitor discount levels closely, as higher discounts were associated with lower profitability across several product categories.
+
+## Technical Skills Demonstrated
+
+- Python
+- Pandas
+- Matplotlib
+- Data Cleaning
+- Data Aggregation
+- GroupBy Analysis
+- Business Intelligence
+- Data Visualization
+- CSV Export Automation
+- Exploratory Data Analysis (EDA)
